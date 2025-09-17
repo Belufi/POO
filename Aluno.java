@@ -2,6 +2,15 @@ public class Aluno {
 
     private String prontuario;
     private String Nome;
+    public Aluno(String Nome, String prontuario){
+        this.prontuario = prontuario;
+        this.Nome = Nome;
+    }
+
+    public Aluno(){}
+    
+
+
 
     public void Estudar(){
         System.out.println("Estudando");
