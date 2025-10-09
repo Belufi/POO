@@ -10,12 +10,16 @@ public class Teste {
             joão.setNome("João da Silva");
             joão.setProntuario("123456");
 
-            Aluno Maria = new Aluno();
+            Aluno Maria = new Aluno("456789" , "");
 
-            Maria.setNome("Maria Cardoso Pinto");
-            Maria.setProntuario("67890");
+            Aluno Jose = new Aluno("123456");
+            Jose.setNome("Jose alves");
+            
+            Endereço LOLO = new Endereço();
+            
 
             System.out.println("Aluno: " + joão.getNome() + "-" + joão.getProntuario());
             System.out.println("Aluno: " + Maria.getNome() + "-" + Maria.getProntuario());
+            System.out.println("Aluno: " + Jose.getNome() + "-" + Jose.getProntuario());
     }
 }

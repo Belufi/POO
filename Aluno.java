@@ -9,7 +9,9 @@ public class Aluno {
 
     public Aluno(){}
     
-
+    public Aluno(String prontuario){
+        this.prontuario = prontuario;
+    }
 
 
     public void Estudar(){
@@ -31,4 +33,6 @@ public class Aluno {
     public void setProntuario(String prontuario) {
         this.prontuario = prontuario;
     }
+
+    
 }
